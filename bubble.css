@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+    color: wheat;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+}
+.circle{
+    position:absolute;
+    background-color: blue;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: azure;
+    opacity: 1;
+    overflow: hidden;
+    animation: grow 5s forward;
+
+}
+
+@keyframes grow{
+    0%{
+        transform: scale(1);
+        opacity: 1;
+        font-size: 10px;
+    }
+    100%
+    {
+        transform: scaleX(3);
+        opacity: 0;
+        font-size: 40px;
+    }
+}
